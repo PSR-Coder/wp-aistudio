@@ -1,0 +1,103 @@
+/* Modal Overlay */
+.aba-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(2px);
+}
+
+/* Modal Content */
+.aba-modal-content {
+    background: #fff;
+    width: 600px;
+    max-width: 90%;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    overflow: hidden;
+    animation: abaFadeIn 0.3s ease-out;
+}
+
+.aba-modal-header {
+    background: #f0f0f1;
+    padding: 15px 20px;
+    border-bottom: 1px solid #c3c4c7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aba-modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #1d2327;
+}
+
+.aba-modal-body {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* Campaign Buttons */
+.aba-campaign-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+}
+
+.aba-campaign-btn:hover:not(:disabled) {
+    border-color: #2271b1;
+    background: #f0f6fc;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.aba-campaign-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #f6f7f7;
+}
+
+.aba-campaign-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #2271b1;
+}
+
+.aba-campaign-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1d2327;
+}
+
+/* Animations */
+@keyframes abaFadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Meta Box Tweaks */
+.aba-meta-box-row {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f0f0f1;
+}
+.aba-meta-box-row:last-child {
+    border-bottom: none;
+}
